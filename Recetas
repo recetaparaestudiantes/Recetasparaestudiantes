@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>20 Recetas Fáciles y Baratas para Estudiantes 2025 | RecetasEstudiantes</title>
+<meta name="description" content="Las 20 recetas más fáciles y baratas para estudiantes universitarios. Desde 0,60€ por ración, origen de cada alimento y dónde comprar más barato. Actualizado cada semana."/>
+<meta name="keywords" content="recetas fáciles estudiantes, recetas baratas universitarios, comida barata estudiantes, recetas rápidas económicas, cocina universitaria"/>
+<meta property="og:title" content="20 Recetas Fáciles y Baratas para Estudiantes 2025"/>
+<meta property="og:description" content="Las 20 recetas más económicas para universitarios. Desde 0,60€. Actualizado cada semana."/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto puede gastar al mes un estudiante en comida?","acceptedAnswer":{"@type":"Answer","text":"Con estas recetas es posible comer por entre 60€ y 90€ al mes comprando ingredientes en formato grande."}},{"@type":"Question","name":"¿Qué supermercado es más barato para estudiantes en España?","acceptedAnswer":{"@type":"Answer","text":"Aldi y Lidl son los más baratos de media, seguidos por Mercadona y Día."}}]}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#faf6ef;--warm:#f2e8d5;--terr:#c0522a;--terr-l:#e07040;
+  --olive:#4a5c38;--olive-l:#6b7f52;--coal:#1e1a16;--mid:#6b5e4e;
+  --border:#e2d9c8;--sh:rgba(30,26,22,.10);
+  --fd:'Georgia',serif;--fb:system-ui,-apple-system,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--cream);color:var(--coal);line-height:1.6}
+
+/* HEADER */
+header{background:var(--coal);position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+.hdr{max-width:1200px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-family:var(--fd);font-size:1.15rem;font-weight:700;color:var(--cream);text-decoration:none;letter-spacing:.01em}
+.logo span{color:var(--terr-l)}
+nav{display:flex;gap:.2rem}
+nav a{color:#c8bfb3;text-decoration:none;font-size:.78rem;font-weight:600;padding:.35rem .75rem;border-radius:6px;letter-spacing:.04em;text-transform:uppercase;transition:all .2s}
+nav a:hover{color:var(--terr-l);background:rgba(255,255,255,.06)}
+
+/* HERO */
+.hero{background:var(--coal);color:var(--cream);padding:clamp(2.5rem,7vw,5rem) 1.5rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 90% 40%,rgba(192,82,42,.22) 0%,transparent 65%),radial-gradient(ellipse 45% 55% at 5% 90%,rgba(74,92,56,.25) 0%,transparent 60%),radial-gradient(ellipse 30% 40% at 50% 10%,rgba(192,82,42,.08) 0%,transparent 60%);pointer-events:none}
+.hero-in{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(192,82,42,.22);border:1px solid rgba(192,82,42,.4);border-radius:50px;padding:.28rem 1rem;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terr-l);margin-bottom:1.2rem}
+.badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--terr-l);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+h1{font-family:var(--fd);font-size:clamp(2rem,5.5vw,3.8rem);line-height:1.08;max-width:720px;margin-bottom:1rem;font-weight:700}
+h1 em{font-style:italic;color:var(--terr-l)}
+.hero-desc{max-width:560px;font-size:.98rem;color:#b0a79e;font-weight:300;margin-bottom:2.2rem;line-height:1.75}
+.stats{display:flex;flex-wrap:wrap;gap:2rem}
+.stat-num{font-family:var(--fd);font-size:1.85rem;font-weight:700;color:var(--cream);line-height:1}
+.stat-lbl{font-size:.68rem;font-weight:600;color:#6a5e56;letter-spacing:.06em;text-transform:uppercase;margin-top:.2rem}
+
+/* FILTER BAR */
+.filter-bar{background:#fff;border-bottom:1px solid var(--border);padding:.85rem 1.5rem;position:sticky;top:58px;z-index:90;box-shadow:0 2px 8px var(--sh)}
+.filter-in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.filter-lbl{font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mid);flex-shrink:0}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem;flex:1}
+.f-btn{background:var(--warm);border:1.5px solid var(--border);border-radius:50px;padding:.3rem .85rem;font-size:.78rem;font-weight:600;color:var(--mid);cursor:pointer;transition:all .2s;font-family:var(--fb)}
+.f-btn:hover,.f-btn.active{background:var(--coal);color:var(--cream);border-color:var(--coal)}
+.search-box{margin-left:auto;position:relative}
+.search-box input{border:1.5px solid var(--border);border-radius:8px;padding:.38rem 2.2rem .38rem .85rem;font-size:.82rem;color:var(--coal);background:var(--cream);outline:none;width:190px;transition:border-color .2s;font-family:var(--fb)}
+.search-box input:focus{border-color:var(--terr)}
+.search-box::after{content:'🔍';position:absolute;right:.6rem;top:50%;transform:translateY(-50%);font-size:.8rem;pointer-events:none}
+
+/* MAIN */
+.main-wrap{max-width:1200px;margin:0 auto;padding:2rem 1.5rem 4rem}
+.results-count{font-size:.8rem;color:var(--mid);margin-bottom:1.4rem;font-weight:500}
+.results-count strong{color:var(--coal)}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.6rem}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+
+/* RECIPE CARD */
+.rcard{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 3px 16px var(--sh);transition:transform .25s,box-shadow .25s;animation:cardIn .4s ease both;display:flex;flex-direction:column}
+.rcard:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(30,26,22,.14)}
+.rcard.hidden{display:none}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+
+/* CARD IMAGE */
+.cimg-wrap{position:relative;height:210px;overflow:hidden;background:var(--warm)}
+.cimg-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;display:block}
+.rcard:hover .cimg-wrap img{transform:scale(1.05)}
+.cimg-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,26,22,.55) 0%,transparent 55%)}
+.cnum-badge{position:absolute;top:.75rem;left:.75rem;background:var(--coal);color:var(--cream);font-family:var(--fd);font-size:.85rem;font-weight:700;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid rgba(255,255,255,.15)}
+.price-badge{position:absolute;top:.75rem;right:.75rem;background:var(--terr);color:#fff;border-radius:10px;padding:.3rem .65rem;text-align:center}
+.price-badge .amt{font-family:var(--fd);font-size:1.15rem;font-weight:700;line-height:1}
+.price-badge .lbl{font-size:.55rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.85;display:block}
+.bottom-tags{position:absolute;bottom:.7rem;left:.75rem;display:flex;gap:.3rem}
+.btag{font-size:.65rem;font-weight:700;letter-spacing:.04em;padding:.18rem .5rem;border-radius:50px;backdrop-filter:blur(6px)}
+.btag-t{background:rgba(254,243,205,.88);color:#7a5c00}
+.btag-o{background:rgba(232,240,222,.88);color:#3a5229}
+
+/* CARD BODY */
+.cbody{padding:1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.cbody h3{font-family:var(--fd);font-size:1.1rem;font-weight:700;color:var(--coal);margin-bottom:.3rem;line-height:1.25}
+.origin-row{display:flex;align-items:center;gap:.4rem;margin-bottom:.7rem;font-size:.75rem;color:var(--mid);font-weight:500}
+.cdesc{font-size:.83rem;color:var(--mid);line-height:1.6;margin-bottom:.85rem;flex:1}
+
+/* INGREDIENTS */
+.ing-title{font-size:.65rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mid);margin-bottom:.45rem}
+.ings{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.85rem}
+.ing-row{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;padding:.3rem .6rem;background:var(--warm);border-radius:7px}
+.ing-info{display:flex;flex-direction:column}
+.ing-n{font-weight:600;color:var(--coal);line-height:1.2}
+.ing-o{font-size:.65rem;color:var(--mid)}
+.ing-p{font-weight:700;color:var(--olive);flex-shrink:0;margin-left:.5rem}
+
+/* STEPS */
+.steps-title{font-size:.65rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mid);margin-bottom:.45rem}
+.steps{list-style:none;display:flex;flex-direction:column;gap:.35rem;margin-bottom:.85rem}
+.steps li{display:flex;gap:.6rem;font-size:.8rem;color:var(--coal);line-height:1.45}
+.sn{background:var(--olive);color:#fff;min-width:19px;height:19px;border-radius:50%;font-size:.6rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:.1rem}
+
+/* WHERE BUY */
+.wb{padding-top:.75rem;border-top:1px dashed var(--border);display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+.wl{font-size:.67rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mid);width:100%;margin-bottom:.15rem}
+.sh{font-size:.71rem;font-weight:600;color:var(--olive);background:#e8f0de;border-radius:6px;padding:.16rem .45rem}
+
+/* EXPAND TOGGLE */
+.toggle-btn{background:none;border:1px solid var(--border);border-radius:8px;padding:.4rem .85rem;font-size:.78rem;font-weight:600;color:var(--mid);cursor:pointer;transition:all .2s;margin-top:.6rem;font-family:var(--fb);align-self:flex-start}
+.toggle-btn:hover{background:var(--coal);color:var(--cream);border-color:var(--coal)}
+.extra{display:none}
+.extra.open{display:block}
+
+/* FOOTER */
+footer{background:var(--coal);color:#7a6e66;text-align:center;padding:2rem 1rem;font-size:.78rem;line-height:1.9}
+footer a{color:var(--terr-l);text-decoration:none}
+
+/* EMPTY STATE */
+.empty{text-align:center;padding:4rem 1rem;display:none}
+.empty.show{display:block}
+.empty p{font-size:1rem;color:var(--mid)}
+
+@media(max-width:600px){
+  nav{display:none}
+  .filter-bar{top:58px}
+  .search-box input{width:140px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hdr">
+    <a href="#" class="logo">Recetas<span>Estudiantes</span></a>
+    <nav>
+      <a href="#recetas">Recetas</a>
+      <a href="#consejos">Consejos</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-in">
+    <div class="badge">Semana 19 · Actualizado 5 mayo 2025</div>
+    <h1>20 Recetas <em>Baratas</em><br>para Estudiantes</h1>
+    <p class="hero-desc">Las 20 recetas más fáciles, rápidas y económicas para universitarios. Origen de cada ingrediente, precio real y dónde comprar más barato. Comer bien sin arruinarse es posible.</p>
+    <div class="stats">
+      <div><div class="stat-num">0,60 €</div><div class="stat-lbl">precio mínimo</div></div>
+      <div><div class="stat-num">≤ 25 min</div><div class="stat-lbl">preparación</div></div>
+      <div><div class="stat-num">20</div><div class="stat-lbl">recetas baratas</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-lbl">apto novatos</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <div class="filter-in">
+    <span class="filter-lbl">Filtrar:</span>
+    <div class="filters">
+      <button class="f-btn active" data-filter="all">🍽 Todas</button>
+      <button class="f-btn" data-filter="vegano">🌿 Vegano</button>
+      <button class="f-btn" data-filter="proteina">💪 Proteína</button>
+      <button class="f-btn" data-filter="rapido">⚡ &lt;15 min</button>
+      <button class="f-btn" data-filter="sin-gluten">🌾 Sin gluten</button>
+      <button class="f-btn" data-filter="bajo-coste">💸 &lt;0,80€</button>
+    </div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Buscar receta…" aria-label="Buscar receta"/>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main-wrap" id="recetas">
+  <p class="results-count">Mostrando <strong id="countNum">20</strong> recetas</p>
+  <div class="grid" id="grid">
+
+    <!-- ══ RECETA 1 ══ -->
+    <article class="rcard" data-tags="vegano rapido bajo-coste" data-name="pasta pomodoro tomate">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91798d9d93?w=500&h=300&fit=crop&auto=format" alt="Pasta al pomodoro con salsa de tomate" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">01</div>
+        <div class="price-badge"><div class="amt">0,80€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Pasta al Pomodoro</h3>
+        <div class="origin-row">🇮🇹 Nápoles, Italia · Siglo XVIII</div>
+        <p class="cdesc">La receta más básica y perfecta de la cocina italiana. Tomate, ajo y aceite de oliva sobre pasta: puro sabor mediterráneo por menos de un euro.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pasta (100 g)</span><span class="ing-o">🇪🇸 España / 🇮🇹 Italia</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate triturado (1 bote)</span><span class="ing-o">🇪🇸 Extremadura</span></div><span class="ing-p">0,45€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Ajo + aceite + sal</span><span class="ing-o">🇪🇸 Andalucía / Las Pedroñeras</span></div><span class="ing-p">0,15€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Cuece la pasta en agua con sal (8–10 min).</li>
+            <li><span class="sn">2</span>Dora el ajo laminado en aceite a fuego medio.</li>
+            <li><span class="sn">3</span>Añade el tomate, sal y pimienta. Cocina 5 min.</li>
+            <li><span class="sn">4</span>Escurre la pasta y mezcla con la salsa.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Mercadona</span><span class="sh">Lidl</span><span class="sh">Aldi</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 2 ══ -->
+    <article class="rcard" data-tags="proteina rapido bajo-coste" data-name="arroz huevo frito soja">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&h=300&fit=crop&auto=format" alt="Arroz frito con huevo y salsa de soja" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">02</div>
+        <div class="price-badge"><div class="amt">0,65€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🥚 Proteína</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Arroz Frito con Huevo y Soja</h3>
+        <div class="origin-row">🇨🇳 China · Hace más de 1.500 años</div>
+        <p class="cdesc">El plato más barato de la lista. Nacido en China para aprovechar el arroz sobrante. Con un huevo y salsa de soja, sabe a restaurante asiático.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Arroz cocido (100 g)</span><span class="ing-o">🇪🇸 Valencia / Murcia</span></div><span class="ing-p">0,10€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Huevo (1 ud)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,18€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Salsa de soja (2 cdas)</span><span class="ing-o">🇨🇳 China / Asia</span></div><span class="ing-p">0,08€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Calienta aceite en sartén a fuego alto.</li>
+            <li><span class="sn">2</span>Añade el arroz y fríe 3 min removiendo.</li>
+            <li><span class="sn">3</span>Haz un hueco, añade el huevo y revuelve.</li>
+            <li><span class="sn">4</span>Añade la soja, mezcla y sirve.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Aldi</span><span class="sh">Tienda asiática</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 3 ══ -->
+    <article class="rcard" data-tags="proteina" data-name="tortilla española patata huevo">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&h=300&fit=crop&auto=format" alt="Tortilla española de patata" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">03</div>
+        <div class="price-badge"><div class="amt">0,60€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 20 min</span><span class="btag btag-o">🥚 Proteína</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Tortilla Española Rápida</h3>
+        <div class="origin-row">🇪🇸 Navarra, España · Documentada en 1817</div>
+        <p class="cdesc">La reina de la cocina española. Versión exprés con patata en microondas: 5 min de cocción en vez de 20. Sale para 2 raciones por 1,20 € en total.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Patata (2 medianas)</span><span class="ing-o">🇪🇸 Castilla y León</span></div><span class="ing-p">0,30€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Huevos (3 ud)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,54€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Cebolla + aceite + sal</span><span class="ing-o">🇪🇸 Castilla-La Mancha</span></div><span class="ing-p">0,16€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Patatas en rodajas finas con aceite y sal, 6 min en microondas a 800W.</li>
+            <li><span class="sn">2</span>Bate 3 huevos con sal y mezcla con las patatas.</li>
+            <li><span class="sn">3</span>Cuaja en sartén 4 min por cada lado.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Mercadona</span><span class="sh">Aldi</span><span class="sh">Mercado local</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 4 ══ -->
+    <article class="rcard" data-tags="vegano sin-gluten proteina" data-name="lentejas verduras legumbre">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&h=300&fit=crop&auto=format" alt="Lentejas con verduras en olla" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">04</div>
+        <div class="price-badge"><div class="amt">0,70€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 30 min</span><span class="btag btag-o">💪 Superproteína</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Lentejas con Verduras</h3>
+        <div class="origin-row">🌍 Próximo Oriente · Hace 8.000 años</div>
+        <p class="cdesc">El alimento más antiguo de la lista. Fuente de proteína vegetal más barata del supermercado. Una olla sale para 3 raciones y aguanta 4 días en nevera.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Lentejas cocidas (bote 400g)</span><span class="ing-o">🇪🇸 Castilla / 🇨🇦 Canadá</span></div><span class="ing-p">0,85€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Zanahoria + cebolla</span><span class="ing-o">🇪🇸 Murcia / Castilla</span></div><span class="ing-p">0,35€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate + pimentón</span><span class="ing-o">🇪🇸 Extremadura / La Vera</span></div><span class="ing-p">0,27€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Sofríe cebolla y zanahoria picadas 8 min.</li>
+            <li><span class="sn">2</span>Añade pimentón, tomate y cocina 5 min.</li>
+            <li><span class="sn">3</span>Incorpora lentejas escurridas y 200 ml de agua.</li>
+            <li><span class="sn">4</span>Cuece 10 min a fuego suave.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Aldi</span><span class="sh">Día</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 5 ══ -->
+    <article class="rcard" data-tags="proteina rapido" data-name="pasta atun tomate alcaparras">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&h=300&fit=crop&auto=format" alt="Pasta con atún y tomate al estilo mediterráneo" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">05</div>
+        <div class="price-badge"><div class="amt">1,10€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🐟 Omega-3</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Pasta con Atún y Tomate</h3>
+        <div class="origin-row">🌊 Mediterráneo · Sicilia, Italia</div>
+        <p class="cdesc">El atún en lata, inventado en el s.XIX, democratizó el pescado azul. Esta receta al estilo siciliano tiene sabor de restaurante y se hace en 15 minutos exactos.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pasta (100 g)</span><span class="ing-o">🇮🇹 Italia / 🇪🇸 España</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Atún en lata (1 lata)</span><span class="ing-o">🌊 Pacífico / Cantábrico</span></div><span class="ing-p">0,55€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate cherry + alcaparras</span><span class="ing-o">🇪🇸 Almería / Murcia</span></div><span class="ing-p">0,28€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Cuece la pasta en agua con sal.</li>
+            <li><span class="sn">2</span>Sofríe ajo, añade los tomates cherry partidos y alcaparras 4 min.</li>
+            <li><span class="sn">3</span>Añade el atún escurrido y la pasta. Mezcla y sirve.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Mercadona</span><span class="sh">Carrefour</span><span class="sh">Lidl</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 6 ══ -->
+    <article class="rcard" data-tags="vegano sin-gluten proteina" data-name="garbanzos espinacas legumbre">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=300&fit=crop&auto=format" alt="Garbanzos con espinacas" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">06</div>
+        <div class="price-badge"><div class="amt">0,75€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Garbanzos con Espinacas</h3>
+        <div class="origin-row">🇪🇸 Sevilla, España · Receta andaluza tradicional</div>
+        <p class="cdesc">El plato estrella de la cocina sevillana. Con bote de garbanzos y espinacas congeladas tienes un plato completo en 15 minutos. Rico en hierro y proteína vegetal.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Garbanzos cocidos (bote)</span><span class="ing-o">🇪🇸 Castilla / Andalucía</span></div><span class="ing-p">0,80€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Espinacas congeladas (200g)</span><span class="ing-o">🇪🇸 Murcia / Valencia</span></div><span class="ing-p">0,30€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Ajo + pimentón + comino</span><span class="ing-o">🇪🇸 La Vera / Cuenca</span></div><span class="ing-p">0,15€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Saltea el ajo en aceite, añade pimentón y comino.</li>
+            <li><span class="sn">2</span>Agrega las espinacas descongeladas y escurridas 3 min.</li>
+            <li><span class="sn">3</span>Añade los garbanzos escurridos y 4 cucharadas de agua.</li>
+            <li><span class="sn">4</span>Cocina 5 min y sirve con pan tostado.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Aldi</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 7 ══ -->
+    <article class="rcard" data-tags="proteina rapido" data-name="macarrones queso mac cheese">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&h=300&fit=crop&auto=format" alt="Macarrones con queso cremosos" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">07</div>
+        <div class="price-badge"><div class="amt">0,90€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🧀 Comfort food</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Macarrones con Queso Cremosos</h3>
+        <div class="origin-row">🇺🇸 EE.UU. / 🇬🇧 Reino Unido · s.XIX</div>
+        <p class="cdesc">La versión estudiantil del mac & cheese americano. Con quesito en porciones y un poco de leche queda cremoso y delicioso. El plato de comfort food más fácil del mundo.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Macarrones (100 g)</span><span class="ing-o">🇮🇹 Italia / 🇪🇸 España</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Quesitos (4 porciones)</span><span class="ing-o">🇪🇸 España / 🇫🇷 Francia</span></div><span class="ing-p">0,40€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Leche (50 ml) + mantequilla</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,10€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Cuece los macarrones en agua con sal.</li>
+            <li><span class="sn">2</span>Escúrrelos y vuelve a la olla a fuego bajo.</li>
+            <li><span class="sn">3</span>Añade los quesitos, leche y mantequilla. Remueve hasta derretir.</li>
+            <li><span class="sn">4</span>Salpimenta y sirve inmediatamente.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Mercadona</span><span class="sh">Aldi</span><span class="sh">Día</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 8 ══ -->
+    <article class="rcard" data-tags="proteina rapido bajo-coste sin-gluten" data-name="huevos revueltos tomate scrambled eggs">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=500&h=300&fit=crop&auto=format" alt="Huevos revueltos con tomate y verduras" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">08</div>
+        <div class="price-badge"><div class="amt">0,65€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 8 min</span><span class="btag btag-o">🥚 Proteína</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Huevos Revueltos con Tomate</h3>
+        <div class="origin-row">🌍 Universal · Preparación milenaria</div>
+        <p class="cdesc">El plato más rápido de la lista: 8 minutos. Dos huevos con tomate maduro, ajo y aceite de oliva. Un desayuno o cena perfecta, económica y proteica.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Huevos (2 ud)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,36€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate maduro (1 ud)</span><span class="ing-o">🇪🇸 Almería / Canarias</span></div><span class="ing-p">0,20€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Ajo + aceite + sal</span><span class="ing-o">🇪🇸 Andalucía</span></div><span class="ing-p">0,08€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Sofríe ajo, añade el tomate en dados 3 min.</li>
+            <li><span class="sn">2</span>Bate los huevos con sal y viértelos en la sartén.</li>
+            <li><span class="sn">3</span>Remueve suavemente a fuego bajo hasta que cuajen al gusto.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Aldi</span><span class="sh">Lidl</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 9 ══ -->
+    <article class="rcard" data-tags="vegano bajo-coste" data-name="sopa fideos caldo verduras">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&h=300&fit=crop&q=80&auto=format" alt="Sopa de fideos con verduras" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">09</div>
+        <div class="price-badge"><div class="amt">0,60€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 20 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Sopa de Fideos con Verduras</h3>
+        <div class="origin-row">🌍 Mediterráneo · Receta universal</div>
+        <p class="cdesc">La sopa más reconfortante y económica para días de frío. Caldo de verduras, fideos y las verduras que tengas en la nevera. Perfecta para cuando estás malo.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Fideos cabello de ángel</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,10€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pastilla de caldo (1 ud)</span><span class="ing-o">🇪🇸 / 🇨🇭 Suiza</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Zanahoria + cebolla + apio</span><span class="ing-o">🇪🇸 Murcia / Valencia</span></div><span class="ing-p">0,25€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Pon 700 ml de agua a hervir con la pastilla de caldo.</li>
+            <li><span class="sn">2</span>Añade la zanahoria y cebolla en trozos pequeños 10 min.</li>
+            <li><span class="sn">3</span>Agrega los fideos y cuece 5 min más. Sirve caliente.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Día</span><span class="sh">Aldi</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 10 ══ -->
+    <article class="rcard" data-tags="vegano rapido" data-name="ensalada pasta fría verano">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&h=300&fit=crop&auto=format" alt="Ensalada de pasta fría con verduras" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">10</div>
+        <div class="price-badge"><div class="amt">0,95€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🥗 Ensalada</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Ensalada de Pasta Fría</h3>
+        <div class="origin-row">🇮🇹 Italia · Adaptación mediterránea</div>
+        <p class="cdesc">Perfecta para preparar el domingo y llevarse en tupper toda la semana. Pasta fría, maíz, aceitunas, atún y lo que tengas en la nevera. Se conserva 4 días.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pasta espiral (100 g)</span><span class="ing-o">🇮🇹 Italia / 🇪🇸 España</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Maíz dulce (½ lata)</span><span class="ing-o">🇺🇸 EE.UU. / 🇵🇹 Portugal</span></div><span class="ing-p">0,30€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Aceitunas + tomate + aceite</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,35€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Cuece la pasta, escúrrela y enfría con agua fría.</li>
+            <li><span class="sn">2</span>Mezcla con el maíz, aceitunas y tomate en dados.</li>
+            <li><span class="sn">3</span>Aliña con aceite, sal y vinagre. Guarda en nevera.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Mercadona</span><span class="sh">Aldi</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 11 ══ -->
+    <article class="rcard" data-tags="vegano sin-gluten bajo-coste rapido" data-name="crema calabaza sopa">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=500&h=300&fit=crop&auto=format" alt="Crema de calabaza naranja cremosa" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">11</div>
+        <div class="price-badge"><div class="amt">0,70€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 25 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Crema de Calabaza</h3>
+        <div class="origin-row">🌍 América Central · Llevada a Europa en s.XVI</div>
+        <p class="cdesc">Uno de los platos más reconfortantes del otoño-invierno. La calabaza es baratísima en temporada y da mucho volumen. Sale para 3 raciones abundantes.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Calabaza (500 g)</span><span class="ing-o">🇪🇸 Castilla / Valencia</span></div><span class="ing-p">0,60€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Cebolla + ajo</span><span class="ing-o">🇪🇸 Castilla-La Mancha</span></div><span class="ing-p">0,20€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pastilla caldo + aceite</span><span class="ing-o">🌍 Universal</span></div><span class="ing-p">0,18€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Sofríe cebolla y ajo. Añade la calabaza en trozos.</li>
+            <li><span class="sn">2</span>Cubre con agua y pastilla de caldo. Cuece 20 min.</li>
+            <li><span class="sn">3</span>Tritura hasta obtener una crema suave. Rectifica de sal.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Mercado local</span><span class="sh">Lidl</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 12 ══ -->
+    <article class="rcard" data-tags="vegano sin-gluten bajo-coste" data-name="cuscus verduras marroqui">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1551326844-4df70f2d7be6?w=500&h=300&fit=crop&auto=format" alt="Cuscús con verduras y especias" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">12</div>
+        <div class="price-badge"><div class="amt">0,80€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 10 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Cuscús con Verduras</h3>
+        <div class="origin-row">🇲🇦 Marruecos / Magreb · Hace 2.000 años</div>
+        <p class="cdesc">El plato más rápido sin contar la pasta: el cuscús se "cocina" solo con agua hirviendo en 5 minutos. Con verduras salteadas tienes un plato completo en 10 min.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Cuscús (100 g)</span><span class="ing-o">🇲🇦 Marruecos / 🇩🇿 Argelia</span></div><span class="ing-p">0,20€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pimiento + calabacín</span><span class="ing-o">🇪🇸 Almería / Murcia</span></div><span class="ing-p">0,35€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Comino + cúrcuma + aceite</span><span class="ing-o">🇮🇳 India / Oriente Medio</span></div><span class="ing-p">0,10€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Pon el cuscús en un bol, cúbrelo con agua hirviendo 1 cm por encima. Tapa 5 min.</li>
+            <li><span class="sn">2</span>Saltea pimiento y calabacín en aceite con las especias 6 min.</li>
+            <li><span class="sn">3</span>Esponja el cuscús con un tenedor y mezcla con las verduras.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Aldi</span><span class="sh">Tienda árabe</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 13 ══ -->
+    <article class="rcard" data-tags="vegano bajo-coste sin-gluten" data-name="patatas bravas fritas salsa">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&h=300&fit=crop&auto=format" alt="Patatas bravas con salsa picante" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">13</div>
+        <div class="price-badge"><div class="amt">0,65€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 25 min</span><span class="btag btag-o">🌶️ Clásico</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Patatas Bravas al Horno</h3>
+        <div class="origin-row">🇪🇸 Madrid, España · Tapeo madrileño</div>
+        <p class="cdesc">La tapa española más popular. Versión al horno (sin aceite extra) para hacerlas más sanas y fáciles. La salsa brava casera con tomate y pimentón es el secreto.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Patata (300 g)</span><span class="ing-o">🇪🇸 Castilla y León / Galicia</span></div><span class="ing-p">0,35€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate triturado (½ bote)</span><span class="ing-o">🇪🇸 Extremadura</span></div><span class="ing-p">0,22€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pimentón picante + vinagre</span><span class="ing-o">🇪🇸 La Vera, Cáceres</span></div><span class="ing-p">0,08€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Corta patatas en dados, aliña con aceite y sal. Hornea a 220°C 20 min.</li>
+            <li><span class="sn">2</span>Para la salsa: sofríe ajo, añade tomate, pimentón, vinagre y sal. Cocina 5 min.</li>
+            <li><span class="sn">3</span>Vierte la salsa sobre las patatas y sirve caliente.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Aldi</span><span class="sh">Día</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 14 ══ -->
+    <article class="rcard" data-tags="proteina rapido" data-name="quesadilla queso jamon tortilla mexicana">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1624300629298-e9de39c13be5?w=500&h=300&fit=crop&auto=format" alt="Quesadillas con queso fundido" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">14</div>
+        <div class="price-badge"><div class="amt">0,85€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 8 min</span><span class="btag btag-o">🧀 Rápida</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Quesadilla de Queso y Jamón</h3>
+        <div class="origin-row">🇲🇽 México · Oaxaca, s.XVI</div>
+        <p class="cdesc">La cena rápida por excelencia. Tortilla de trigo, queso y jamón: 8 minutos y listo. Versión mexicana del bocadillo mixto, mucho más crujiente y sabrosa.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tortillas de trigo (2 ud)</span><span class="ing-o">🇲🇽 México / 🇪🇸 España</span></div><span class="ing-p">0,20€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Queso en lonchas (2 ud)</span><span class="ing-o">🇪🇸 España / 🇳🇱 Holanda</span></div><span class="ing-p">0,30€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Jamón york (2 lonchas)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,25€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Coloca una tortilla en la sartén a fuego medio-bajo.</li>
+            <li><span class="sn">2</span>Añade queso y jamón en una mitad. Dobla la tortilla.</li>
+            <li><span class="sn">3</span>Cocina 2 min por cada lado hasta que el queso se derrita.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Mercadona</span><span class="sh">Carrefour</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 15 ══ -->
+    <article class="rcard" data-tags="proteina sin-gluten rapido" data-name="ensalada garbanzos proteina">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?w=500&h=300&fit=crop&auto=format" alt="Ensalada de garbanzos colorida" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">15</div>
+        <div class="price-badge"><div class="amt">0,85€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 5 min</span><span class="btag btag-o">🥗 Sin cocinar</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Ensalada de Garbanzos</h3>
+        <div class="origin-row">🌍 Mediterráneo · Receta sin cocción</div>
+        <p class="cdesc">La receta más rápida de la lista: ¡5 minutos sin encender el fuego! Abre el bote de garbanzos, mezcla con verduras y aliña. Alta en proteína y fibra.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Garbanzos cocidos (bote)</span><span class="ing-o">🇪🇸 Andalucía / Castilla</span></div><span class="ing-p">0,80€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate + pepino + cebolla</span><span class="ing-o">🇪🇸 Almería / Murcia</span></div><span class="ing-p">0,35€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Limón + aceite + sal + comino</span><span class="ing-o">🇪🇸 Murcia / Andalucía</span></div><span class="ing-p">0,10€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Escurre y aclara los garbanzos bajo el grifo.</li>
+            <li><span class="sn">2</span>Mezcla con tomate, pepino y cebolla en dados.</li>
+            <li><span class="sn">3</span>Aliña con zumo de limón, aceite, sal y comino.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Aldi</span><span class="sh">Lidl</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 16 ══ -->
+    <article class="rcard" data-tags="vegano rapido bajo-coste" data-name="crema tomate sopa">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?w=500&h=300&fit=crop&auto=format" alt="Crema de tomate casera" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">16</div>
+        <div class="price-badge"><div class="amt">0,65€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 20 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Crema de Tomate Casera</h3>
+        <div class="origin-row">🇮🇹 Italia · s.XIX · popularizada mundialmente</div>
+        <p class="cdesc">Con botes de tomate triturado y un poco de cebolla tienes una crema de tomate espectacular. Mucho mejor que las de tetrabrik y sale para 3 raciones por menos de 2 €.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate triturado (2 botes)</span><span class="ing-o">🇪🇸 Extremadura</span></div><span class="ing-p">0,90€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Cebolla + ajo</span><span class="ing-o">🇪🇸 Castilla-La Mancha</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Aceite + azúcar + sal</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,10€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Sofríe cebolla y ajo en aceite 8 min a fuego medio.</li>
+            <li><span class="sn">2</span>Añade el tomate, pizca de azúcar (quita la acidez) y sal.</li>
+            <li><span class="sn">3</span>Cuece 10 min y tritura. Sirve con pan tostado.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Día</span><span class="sh">Aldi</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 17 ══ -->
+    <article class="rcard" data-tags="vegano" data-name="pizza casera rapida masa fina">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&h=300&fit=crop&q=80&auto=format" alt="Pizza casera rápida con ingredientes frescos" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">17</div>
+        <div class="price-badge"><div class="amt">1,20€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 20 min</span><span class="btag btag-o">🍕 Italiana</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Pizza Casera con Base de Tortilla</h3>
+        <div class="origin-row">🇮🇹 Nápoles, Italia · Adaptación estudiantil</div>
+        <p class="cdesc">El truco estudiantil definitivo: usa tortilla de trigo como base de pizza. Sale crujiente en 10 minutos en el horno. Añade los toppings que quieras del frigo.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tortilla de trigo grande</span><span class="ing-o">🇲🇽 México / 🇪🇸 España</span></div><span class="ing-p">0,20€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Tomate triturado (3 cdas)</span><span class="ing-o">🇪🇸 Extremadura</span></div><span class="ing-p">0,15€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Mozzarella rallada + orégano</span><span class="ing-o">🇮🇹 Italia / 🇬🇷 Grecia</span></div><span class="ing-p">0,55€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Precalienta el horno a 220°C.</li>
+            <li><span class="sn">2</span>Extiende tomate sobre la tortilla, añade queso y orégano.</li>
+            <li><span class="sn">3</span>Hornea 8–10 min hasta que el queso burbujee.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Mercadona</span><span class="sh">Carrefour</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 18 ══ -->
+    <article class="rcard" data-tags="vegano sin-gluten rapido" data-name="salteado verduras arroz wok">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&h=300&fit=crop&auto=format" alt="Salteado de verduras colorido en wok" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">18</div>
+        <div class="price-badge"><div class="amt">0,90€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 15 min</span><span class="btag btag-o">🌿 Vegano</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Salteado de Verduras con Arroz</h3>
+        <div class="origin-row">🇨🇳 China · Técnica del wok milenaria</div>
+        <p class="cdesc">La técnica china del wok transforma cualquier verdura en un plato delicioso en minutos. Pimiento, calabacín, cebolla y zanahoria con arroz y soja.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Arroz cocido (100 g)</span><span class="ing-o">🇪🇸 Valencia / Murcia</span></div><span class="ing-p">0,10€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Pimiento + calabacín + zanahoria</span><span class="ing-o">🇪🇸 Almería / Murcia</span></div><span class="ing-p">0,55€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Soja + aceite de sésamo</span><span class="ing-o">🇨🇳 China / Asia</span></div><span class="ing-p">0,12€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Calienta aceite a fuego alto. Saltea las verduras 5 min sin para de mover.</li>
+            <li><span class="sn">2</span>Añade el arroz cocido y la soja. Saltea 3 min más.</li>
+            <li><span class="sn">3</span>Añade unas gotas de aceite de sésamo al final y sirve.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Lidl</span><span class="sh">Aldi</span><span class="sh">Tienda asiática</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 19 ══ -->
+    <article class="rcard" data-tags="proteina" data-name="sandwich bocadillo tortilla francesa">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&h=300&fit=crop&auto=format" alt="Bocadillo de tortilla francesa" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">19</div>
+        <div class="price-badge"><div class="amt">0,70€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 8 min</span><span class="btag btag-o">🥚 Proteína</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Bocadillo de Tortilla Francesa</h3>
+        <div class="origin-row">🇪🇸 España · Bocadillo clásico de bar</div>
+        <p class="cdesc">El bocadillo más icónico de España. Una tortilla francesa de 2 huevos bien esponjosa dentro de un bollo crujiente. Comida rápida casera sin trampa.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Huevos (2 ud)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,36€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Bollo de pan (1 ud)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,20€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Sal + mantequilla + aceite</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,08€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Bate los huevos con sal hasta que quede bien mezclado.</li>
+            <li><span class="sn">2</span>En sartén con mantequilla, vierte los huevos y enrolla con espátula.</li>
+            <li><span class="sn">3</span>Mete dentro del bollo abierto. Listo en 8 minutos.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Panadería local</span><span class="sh">Mercadona</span><span class="sh">Día</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ══ RECETA 20 ══ -->
+    <article class="rcard" data-tags="sin-gluten proteina bajo-coste" data-name="arroz leche postre dulce">
+      <div class="cimg-wrap">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=300&fit=crop&auto=format" alt="Arroz con leche cremoso con canela" loading="lazy"/>
+        <div class="cimg-overlay"></div>
+        <div class="cnum-badge">20</div>
+        <div class="price-badge"><div class="amt">0,60€</div><span class="lbl">ración</span></div>
+        <div class="bottom-tags"><span class="btag btag-t">⏱ 30 min</span><span class="btag btag-o">🍮 Postre</span></div>
+      </div>
+      <div class="cbody">
+        <h3>Arroz con Leche</h3>
+        <div class="origin-row">🇪🇸 Asturias, España · Postre tradicional</div>
+        <p class="cdesc">El postre casero más barato y delicioso. Arroz, leche, azúcar y canela: cuatro ingredientes que tienes seguro en casa. Sale para 3 raciones por menos de 2 €.</p>
+        <div class="ing-title">Ingredientes y origen</div>
+        <div class="ings">
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Arroz redondo (80 g)</span><span class="ing-o">🇪🇸 Valencia</span></div><span class="ing-p">0,10€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Leche entera (500 ml)</span><span class="ing-o">🇪🇸 España</span></div><span class="ing-p">0,45€</span></div>
+          <div class="ing-row"><div class="ing-info"><span class="ing-n">Azúcar + canela + limón</span><span class="ing-o">🇧🇷 Brasil / 🇪🇸 España</span></div><span class="ing-p">0,12€</span></div>
+        </div>
+        <button class="toggle-btn" onclick="toggleExtra(this)">Ver preparación ↓</button>
+        <div class="extra">
+          <div class="steps-title">Preparación</div>
+          <ol class="steps">
+            <li><span class="sn">1</span>Calienta la leche con piel de limón y canela en rama hasta hervir.</li>
+            <li><span class="sn">2</span>Añade el arroz y cuece a fuego bajo 25–30 min removiendo cada 2 min.</li>
+            <li><span class="sn">3</span>Añade azúcar, mezcla y sirve con canela molida por encima.</li>
+          </ol>
+          <div class="wb"><span class="wl">💸 Más barato en:</span><span class="sh">Aldi</span><span class="sh">Lidl</span><span class="sh">Mercadona</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div><!-- /grid -->
+  <div class="empty" id="emptyState">
+    <p>🔍 No se encontraron recetas con ese filtro.<br><strong>Prueba con otro término o categoría.</strong></p>
+  </div>
+</main>
+
+<footer>
+  <p><strong style="color:#faf6ef">RecetasEstudiantes.es</strong> · 20 recetas · Actualizado cada lunes</p>
+  <p style="margin-top:.4rem"><a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Contacto</a></p>
+  <p style="margin-top:.5rem;font-size:.7rem">Precios orientativos consultados en mayo 2025 en supermercados españoles.</p>
+</footer>
+
+<script>
+  // Expandir / colapsar pasos
+  function toggleExtra(btn) {
+    const extra = btn.nextElementSibling;
+    const open = extra.classList.toggle('open');
+    btn.textContent = open ? 'Ocultar preparación ↑' : 'Ver preparación ↓';
+  }
+
+  // Filtros
+  const filterBtns = document.querySelectorAll('.f-btn');
+  const cards = document.querySelectorAll('.rcard');
+  const searchInput = document.getElementById('searchInput');
+  const countNum = document.getElementById('countNum');
+  const emptyState = document.getElementById('emptyState');
+  let activeFilter = 'all';
+
+  function applyFilters() {
+    const query = searchInput.value.toLowerCase().trim();
+    let visible = 0;
+    cards.forEach(card => {
+      const tags = card.dataset.tags || '';
+      const name = card.dataset.name || '';
+      const matchFilter = activeFilter === 'all' || tags.includes(activeFilter);
+      const matchSearch = !query || name.includes(query) || tags.includes(query);
+      if (matchFilter && matchSearch) {
+        card.classList.remove('hidden');
+        visible++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    countNum.textContent = visible;
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+</script>
+</body>
+</html>
